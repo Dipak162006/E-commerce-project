@@ -1,7 +1,7 @@
 import axios from 'axios';
+import { useEffect,useState } from 'react'
 import { Header } from '../components/Header';
 import CheckmarkIcon from '../assets/images/icons/checkmark.png';
-import { products } from '../../starting-code/data/products';
 import './HomePage.css'
 
 export function HomePage() {
@@ -13,11 +13,14 @@ export function HomePage() {
       });
     })
   */
+  const [ products , setProducts ] = useState([]);
   
-  axios.get('http://localhost:3000/api/products')
-    .then((response) => {
-        console.log(response.data);
+  useEffect(() => {
+    axios.get('http://localhost:3000/api/products')
+      .then((response) => {
+        setProducts(response.data);
       })
+  }, []);
 
   return (
     <>
