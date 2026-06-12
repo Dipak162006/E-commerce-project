@@ -15,7 +15,7 @@ export function Product({ product, loadCart }) {
     await loadCart();
   }
 
-  const selectQuantity = () => {
+  const selectQuantity = (event) => {
     const quantitySelected = Number(event.target.value);
     setQuantity(quantitySelected);
   }
