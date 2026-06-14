@@ -1,7 +1,7 @@
 import { OrderHeader } from './OrderHeader';
 import { OrderDetailGrid } from './OrderDetailGrid';
 
-export function OrderGrid({ orders }) {
+export function OrderGrid({ orders, loadCart }) {
   return (
     <div className="orders-grid">
       {orders.map((order) => {
@@ -10,7 +10,7 @@ export function OrderGrid({ orders }) {
 
             <OrderHeader order={order} />
 
-            <OrderDetailGrid order={order} />
+            <OrderDetailGrid order={order} loadCart={loadCart} />
             
           </div>
         );
