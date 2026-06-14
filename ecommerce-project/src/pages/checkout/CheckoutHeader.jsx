@@ -22,7 +22,7 @@ export function CheckoutHeader({ cart }) {
 
         <div className="checkout-header-middle-section">
           Checkout (<NavLink className="return-to-home-link"
-            to="/">{totalQuantity} items</NavLink>)
+            to="/">{ totalQuantity } items</NavLink>)
         </div>
 
         <div className="checkout-header-right-section">
