@@ -59,7 +59,9 @@ export function PaymentSummary({ paymentSummary, loadCart }) {
             </div>
           </div>
 
-          <button className="place-order-button button-primary" onClick={createOredr}>
+          <button className="place-order-button button-primary" 
+            data-testid="place-order-button"
+            onClick={createOredr}>
             Place your order
           </button>
         </>
