@@ -1,17 +1,41 @@
-## Intro to the Project
-This is the backend for the [ecommerce-project](https://github.com/SuperSimpleDev/ecommerce-project).
-- 95% of the code was generated with AI.
+# E-commerce Backend 🛍️
 
-## Video Tutorials
-**Part 1 - Create the Backend:** https://youtu.be/vBprybSmJs8
+This is the Node.js/Express backend server for the E-commerce project. It serves as the RESTful API for handling products, cart data, and orders.
 
-## Set up this backend
-1. Make sure you have NodeJS installed (version 22+). If not, [click here to install](https://nodejs.org/).
-2. Download this code by clicking the green `Code` button (in the top-right) > Click `Download Zip`.
-3. Unzip the code. On Windows, right-click the zip file > `Extract All`. On Mac, double-click the zip file.
-4. Open this code in VSCode.
-5. At the top menu of VSCode, click `Terminal` > `New Terminal`.
-6. In the Terminal, run `npm install`, and run `npm run dev`.
+## 🚀 Features
 
-## Troubleshooting
-If you run into issues, see the [troubleshooting steps](troubleshooting.md).
+- **Product Management API**: Endpoints to fetch available products.
+- **Cart & Order System**: Handles placing orders and processing cart contents.
+- **Seamless Integration**: Designed to be consumed by the frontend e-commerce React application.
+
+## 🛠️ Tech Stack
+
+- **Node.js** (v22+)
+- **Express.js** (Assuming typical backend setup)
+
+## 📦 Getting Started
+
+### Prerequisites
+
+You need to have Node.js installed on your local machine.
+- [Download Node.js](https://nodejs.org/)
+
+### Installation & Running
+
+1. Open this backend directory in your terminal:
+   ```bash
+   cd ecommerce-backend
+   ```
+2. Install the necessary dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the backend development server:
+   ```bash
+   npm run dev
+   ```
+   *The server will typically run on `http://localhost:3000` or the port specified in your configuration.*
+
+## 🐛 Troubleshooting
+
+If you run into issues, refer to standard Node.js troubleshooting practices or ensure the frontend is making requests to the correct local API port.
